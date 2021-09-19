@@ -4,3 +4,5 @@ Welcome to the nextjs-woocommerce-restapi wiki!
 1. [Adding Header](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/1)
 2. [Adding Footer and SVG Icons](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/2)
 3. [Adding Get Products API](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/3)
+4. [Display Products](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/5)
+5. [Adding Product Price](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/10)
