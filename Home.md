@@ -6,3 +6,4 @@ Welcome to the nextjs-woocommerce-restapi wiki!
 3. [Adding Get Products API](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/3)
 4. [Display Products](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/5)
 5. [Adding Product Price](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/10)
+6. [Add To Cart And View Cart](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/14)
