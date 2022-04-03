@@ -9,4 +9,4 @@ Welcome to the nextjs-woocommerce-restapi wiki!
 6. [Add To Cart And View Cart](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/14)
 7. [Add To Cart View Cart Functionality](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/17)
 8. [Add Product To Bag Using Context API](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/18)
-9. [Cart Page/ Update Cart/ Delete Cart/Item](feature/cart-page)
+9. [Cart Page/ Update Cart/ Delete Cart/Item](https://github.com/imranhsayed/nextjs-woocommerce-restapi/pull/25)
